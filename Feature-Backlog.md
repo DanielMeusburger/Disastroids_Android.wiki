@@ -8,10 +8,11 @@ Android:
  - Send "Phone Position"
  - Send special events (e.g. fast movement)
  - Multiplayer: Identify the phone and send a UID
+ - Additional Class for settings (controlling Unity)
 
 Unity:
+ - Setup Screen
  - Scripts to attach to the player objects (UDP, Player Position)
  - Simple game interface (player whiches moves and has to evade randomly generated asteroids)
  - Collision
  - Shooting (tap)
-
