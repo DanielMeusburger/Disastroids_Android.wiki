@@ -8,6 +8,7 @@ Android:
  - Develop special events (e.g. fast movement for evade move)
  - Multiplayer: Identify the phone and send a UID
  - Additional Class for settings (controlling Unity, where to send it to)
+ - Constants (Default IP)
 
 Unity:
  - Setup Screen
