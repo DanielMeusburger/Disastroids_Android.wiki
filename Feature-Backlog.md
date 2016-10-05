@@ -8,7 +8,7 @@ Android:
  - Send "Phone Position"
  - Send special events (e.g. fast movement)
  - Multiplayer: Identify the phone and send a UID
- - Additional Class for settings (controlling Unity)
+ - Additional Class for settings (controlling Unity, where to send it to)
 
 Unity:
  - Setup Screen
