@@ -4,9 +4,8 @@ Android:
  - Simple listener to the events (seperate classes for gestures)
  - Detect Movement 
  - Detect Gestures https://developer.android.com/training/gestures/detector.html
- - Set Inital Phone Position (Screen + Logic)
- - Send "Phone Position"
- - Send special events (e.g. fast movement for evade move)
+ - Create Documentation for all the Sensor Value (roll, pitch, fire,...) which are sent to Unity
+ - Develop special events (e.g. fast movement for evade move)
  - Multiplayer: Identify the phone and send a UID
  - Additional Class for settings (controlling Unity, where to send it to)
 
